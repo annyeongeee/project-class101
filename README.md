@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/annyeongee/project-class101/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-class101/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-class101/blob/main/README_ja.md)
+[English](https://github.com/annyeongeee/project-class101/blob/main/README_en.md) | [한국어](https://github.com/annyeongeee/project-class101/blob/main/README.md) | [日本語](https://github.com/annyeongeee/project-class101/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,7 +14,7 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://annyeongee.github.io/project-class101/index.html
+- 바로가기 (Web-site): https://annyeongeee.github.io/project-class101/index.html
 
 <br/>
 
@@ -90,7 +90,7 @@
 
 <br/>
 
-### [Main Page](https://annyeongee.github.io/project-class101/index.html)
+### [Main Page](https://annyeongeee.github.io/project-class101/index.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -119,7 +119,7 @@
 
 <br/>
 
-### [Sub Page: Sign Up](https://annyeongee.github.io/project-class101/html/member-register.html)
+### [Sub Page: Sign Up](https://annyeongeee.github.io/project-class101/html/member-register.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -137,7 +137,7 @@
 
 <br/>
 
-### [Sub Page: Course List](https://annyeongee.github.io/project-class101/html/category-main.html)
+### [Sub Page: Course List](https://annyeongeee.github.io/project-class101/html/category-main.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -156,7 +156,7 @@
 
 <br/>
 
-### [Sub Page: Course Detail](https://annyeongee.github.io/project-class101/html/class-detail.html)
+### [Sub Page: Course Detail](https://annyeongeee.github.io/project-class101/html/class-detail.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -175,7 +175,7 @@
 
 <br/>
 
-### [Sub Page: Shopping](https://annyeongee.github.io/project-class101/html/take-course.html)
+### [Sub Page: Shopping](https://annyeongeee.github.io/project-class101/html/take-course.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -202,7 +202,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/annyeongee
+- GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
